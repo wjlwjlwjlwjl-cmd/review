@@ -1,118 +1,112 @@
 <mxfile host="Electron">
   <diagram name="第 1 页" id="bkpg-vmdH6seOqs-yyFy">
-    <mxGraphModel dx="1259" dy="802" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="10000" pageHeight="10000" math="0" shadow="0">
+    <mxGraphModel dx="790" dy="630" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="10020" pageHeight="10000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="5XmcL4nCWeQa0Juoz7lz-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="650" width="143" x="135" y="198" as="geometry" />
+          <mxGeometry height="650" width="143" x="1959.92" y="1560" as="geometry" />
         </mxCell>
         <mxCell id="5XmcL4nCWeQa0Juoz7lz-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="41" width="143" x="135" y="369" as="geometry" />
+          <mxGeometry height="41" width="143" x="1959.92" y="1731" as="geometry" />
         </mxCell>
         <mxCell id="5XmcL4nCWeQa0Juoz7lz-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="41" width="143" x="135" y="410" as="geometry" />
+          <mxGeometry height="41" width="143" x="1959.92" y="1772" as="geometry" />
         </mxCell>
         <mxCell id="5XmcL4nCWeQa0Juoz7lz-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;*active&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="172" y="374.5" as="geometry" />
+          <mxGeometry height="30" width="60" x="1996.92" y="1736.5" as="geometry" />
         </mxCell>
         <mxCell id="5XmcL4nCWeQa0Juoz7lz-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;font style=&quot;&quot;&gt;*&lt;/font&gt;&lt;font style=&quot;&quot;&gt;ex&lt;/font&gt;&lt;/font&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;pired&lt;/font&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="172" y="415.5" as="geometry" />
+          <mxGeometry height="30" width="60" x="1996.92" y="1777.5" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="87" width="143" x="135" y="488" as="geometry" />
+          <mxGeometry height="87" width="143" x="1959.92" y="1850" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="87" width="143" x="135" y="575" as="geometry" />
+          <mxGeometry height="87" width="143" x="1959.92" y="1937" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="34" width="143" x="135" y="514.5" as="geometry" />
+          <mxGeometry height="34" width="143" x="1959.92" y="1876.5" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="34" width="143" x="135" y="601.5" as="geometry" />
+          <mxGeometry height="34" width="143" x="1959.92" y="1963.5" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;nr_active&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="176.5" y="488" as="geometry" />
+          <mxGeometry height="30" width="60" x="2001.42" y="1850" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;nr_active&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="176.5" y="575" as="geometry" />
+          <mxGeometry height="30" width="60" x="2001.42" y="1937" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;bitmap[5]&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="176.5" y="516.5" as="geometry" />
+          <mxGeometry height="30" width="60" x="2001.42" y="1878.5" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;bitmap[5]&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="176.5" y="601.5" as="geometry" />
+          <mxGeometry height="30" width="60" x="2001.42" y="1963.5" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;queue[140&lt;/font&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;]&lt;/font&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="172" y="545" as="geometry" />
+          <mxGeometry height="30" width="60" x="1996.92" y="1907" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;queue[140&lt;/font&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;]&lt;/font&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="176.5" y="632" as="geometry" />
+          <mxGeometry height="30" width="60" x="2001.42" y="1994" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.003;entryY=0.452;entryDx=0;entryDy=0;entryPerimeter=0;" target="5XmcL4nCWeQa0Juoz7lz-1" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="330" y="391.13" />
+              <mxPoint x="2154.92" y="1753.13" />
             </Array>
-            <mxPoint x="279.09" y="391.13" as="sourcePoint" />
-            <mxPoint x="521" y="500" as="targetPoint" />
+            <mxPoint x="2104.01" y="1753.13" as="sourcePoint" />
+            <mxPoint x="2345.92" y="1862" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-13" edge="1" parent="1" source="5XmcL4nCWeQa0Juoz7lz-4" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.025;entryY=0.09;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-2" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="58.96" y="480.7" />
+              <mxPoint x="1883.88" y="1842.7" />
             </Array>
-            <mxPoint x="471" y="550" as="sourcePoint" />
-            <mxPoint x="521" y="500" as="targetPoint" />
+            <mxPoint x="2295.92" y="1912" as="sourcePoint" />
+            <mxPoint x="2345.92" y="1862" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-16" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;每个 CPU 都有自己的 runqueue&lt;/h1&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;1. nr_active，表示可运行的进程，也就是直接放到 cpu 上就可以跑的进程的数量（比如正在等待 io 的这类阻塞的进程就不算）&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;2. bitmap，快速找到存在可运行进程的优先级&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;3. queue，每个节点是 task_struct 的双向链表&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;4. queue 共 140 的长度，对应到 0 ～ 139 的优先级。0 ~ 99 为实时优先级，不在 nice 值的影响范围内；nice 值用来对优先级进行调整，范围为 -20 ~ 19，而我们的用户级进程默认优先级就是 120， 对应到这里的 queue 长度。&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;5. 孤儿进程是子进程返回之前，父进程就已经退出，这种情况一般会交付给 1 号进程托管；僵尸进程是另一种情况，父进程调用 wait/waitpid 之前，子进程就已经退出，导致其 task_struct 可能依然在内核中占用内存，同时 pid 也没有被释放（pid 是有限的资源，可通过 cat /proc/sys/kernel/pid_max 查看&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;6. active 指针可以找到时间片尚存的待运行进程的队列，expired 找到时间片已耗尽的；合适的时候，两个指针的指向互换，就可以交换更新运行队列与时间片耗尽的队列&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="347" width="562" x="336" y="213" as="geometry" />
+          <mxGeometry height="347" width="562" x="2160.92" y="1575" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-17" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-1" style="endArrow=classic;html=1;rounded=0;exitX=0.987;exitY=0.856;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="471" y="683" as="sourcePoint" />
-            <mxPoint x="433.42" y="638.71" as="targetPoint" />
+            <mxPoint x="2295.92" y="2045" as="sourcePoint" />
+            <mxPoint x="2258.34" y="2000.71" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="417" width="120" x="436" y="628" as="geometry" />
+          <mxGeometry height="631" width="120" x="2260.92" y="1990" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;pid，进程id&lt;/font&gt;" vertex="1">
-          <mxGeometry height="27" width="120" x="436" y="644" as="geometry" />
+          <mxGeometry height="27" width="120" x="2260.92" y="2006" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;mm&lt;/font&gt;" vertex="1">
-          <mxGeometry height="34" width="120" x="436" y="696" as="geometry" />
-        </mxCell>
-        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-21" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-20" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="471" y="808" as="sourcePoint" />
-            <mxPoint x="636.73" y="709.33" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry height="34" width="120" x="2260.92" y="2508.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;active_mm&lt;/font&gt;" vertex="1">
-          <mxGeometry height="34" width="120" x="436" y="730" as="geometry" />
+          <mxGeometry height="34" width="120" x="2260.92" y="2542.88" as="geometry" />
         </mxCell>
-        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-23" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-20" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-23" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-20" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.715;entryY=0.044;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-25" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="471" y="806" as="sourcePoint" />
-            <mxPoint x="363.83" y="769.15" as="targetPoint" />
+            <mxPoint x="2295.92" y="2168" as="sourcePoint" />
+            <mxPoint x="2188.75" y="2131.15" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-26" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-22" style="endArrow=classic;html=1;rounded=0;exitX=0.066;exitY=0.594;exitDx=0;exitDy=0;exitPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-25" value="">
+        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-26" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-18" style="endArrow=classic;html=1;rounded=0;exitX=0.023;exitY=0.913;exitDx=0;exitDy=0;exitPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-25" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="444" y="750" as="sourcePoint" />
-            <mxPoint x="368.23" y="767.98" as="targetPoint" />
+            <mxPoint x="2260.92" y="2622.996" as="sourcePoint" />
+            <mxPoint x="2185.23" y="2398.9" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-25" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;struct mm_strutct&lt;/h1&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;内存描述符，一个 task_struct 中只有一个，描述进程的地址空间。active_mm 为内核进程使用，此时 mm 为 NULL，表示没有地址空间（不是真的没有，内核进程可以使用任意进程的地址空间）&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="305" width="132" x="286" y="776" as="geometry" />
+          <mxGeometry height="305" width="132" x="2095" y="2649.8" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="634.83" y="708.09" as="sourcePoint" />
-            <mxPoint x="762.78" y="622.88" as="targetPoint" />
+            <mxPoint x="2437.13" y="2254.9700000000003" as="sourcePoint" />
+            <mxPoint x="2565.08" y="2169.76" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-29" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-28" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Label" vertex="1">
@@ -125,8 +119,8 @@
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.019;entryY=0.135;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-34" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="634.24" y="709.84" as="sourcePoint" />
-            <mxPoint x="763.3" y="649.44" as="targetPoint" />
+            <mxPoint x="2436.54" y="2256.7200000000003" as="sourcePoint" />
+            <mxPoint x="2565.6" y="2196.32" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-32" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-31" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Label" vertex="1">
@@ -138,30 +132,30 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="434" width="120" x="763" y="620" as="geometry" />
+          <mxGeometry height="434" width="120" x="2565.3" y="2166.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;stack segment&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="763" y="623" as="geometry" />
+          <mxGeometry height="60" width="120" x="2565.3" y="2169.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="mmap segment，共享区" vertex="1">
-          <mxGeometry height="60" width="120" x="763" y="716" as="geometry" />
+          <mxGeometry height="60" width="120" x="2565.3" y="2262.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="UC_ZkKNs-UR2Lu3csGiQ-36" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="635.89" y="713.41" as="sourcePoint" />
-            <mxPoint x="823" y="782" as="targetPoint" />
+            <mxPoint x="2438.19" y="2260.29" as="sourcePoint" />
+            <mxPoint x="2625.3" y="2328.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-38" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-37" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="mmap_base" vertex="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;heap segment，堆&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="763" y="809" as="geometry" />
+          <mxGeometry height="60" width="120" x="2565.3" y="2355.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-44" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.005;entryY=0.44;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-34" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="636.81" y="712.25" as="sourcePoint" />
-            <mxPoint x="823" y="782" as="targetPoint" />
+            <mxPoint x="2439.1099999999997" y="2259.13" as="sourcePoint" />
+            <mxPoint x="2625.3" y="2328.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-51" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="brk" vertex="1">
@@ -171,8 +165,8 @@
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-52" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="UC_ZkKNs-UR2Lu3csGiQ-39" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="633.35" y="711.55" as="sourcePoint" />
-            <mxPoint x="798" y="757" as="targetPoint" />
+            <mxPoint x="2435.65" y="2258.43" as="sourcePoint" />
+            <mxPoint x="2600.3" y="2303.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-53" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="start_brk" vertex="1">
@@ -181,24 +175,24 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="146" width="120" x="763" y="908" as="geometry" />
+          <mxGeometry height="146" width="120" x="2565.3" y="2454.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;data segment&lt;/font&gt;" vertex="1">
-          <mxGeometry height="54" width="120" x="763" y="954" as="geometry" />
+          <mxGeometry height="54" width="120" x="2565.3" y="2500.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-73" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="UC_ZkKNs-UR2Lu3csGiQ-39" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;bss segment&lt;/font&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="793" y="920" as="geometry" />
+          <mxGeometry height="30" width="60" x="2595.3" y="2466.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;text segment&lt;/font&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="793" y="1017" as="geometry" />
+          <mxGeometry height="30" width="60" x="2595.3" y="2563.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-63" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.028;entryY=0.328;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-54" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="635.78" y="718.54" as="sourcePoint" />
-            <mxPoint x="823" y="894" as="targetPoint" />
+            <mxPoint x="2438.08" y="2265.42" as="sourcePoint" />
+            <mxPoint x="2625.3" y="2440.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-64" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-63" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Label" vertex="1">
@@ -213,213 +207,449 @@
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-66" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.015;entryY=0.666;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-54" value="start_data">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="632.54" y="718.02" as="sourcePoint" />
-            <mxPoint x="720" y="892" as="targetPoint" />
+            <mxPoint x="2434.84" y="2264.9" as="sourcePoint" />
+            <mxPoint x="2522.3" y="2438.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-68" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="end_code">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="656.19" y="983.75" />
+              <mxPoint x="2458.49" y="2530.63" />
             </Array>
-            <mxPoint x="631.58" y="715.28" as="sourcePoint" />
-            <mxPoint x="762.56" y="1005.62" as="targetPoint" />
+            <mxPoint x="2433.88" y="2262.16" as="sourcePoint" />
+            <mxPoint x="2564.8599999999997" y="2552.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-70" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="UC_ZkKNs-UR2Lu3csGiQ-54" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="610.62" y="1047.04" />
+              <mxPoint x="2412.92" y="2593.92" />
             </Array>
-            <mxPoint x="632.61" y="712.03" as="sourcePoint" />
-            <mxPoint x="823" y="894" as="targetPoint" />
+            <mxPoint x="2434.91" y="2258.91" as="sourcePoint" />
+            <mxPoint x="2625.3" y="2440.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-71" connectable="0" parent="UC_ZkKNs-UR2Lu3csGiQ-70" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="start_code" vertex="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="动态开辟的内存，new，malloc ..." vertex="1">
-          <mxGeometry height="30" width="60" x="898" y="828" as="geometry" />
+          <mxGeometry height="30" width="60" x="2700.3" y="2374.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="局部变量等" vertex="1">
-          <mxGeometry height="30" width="110" x="877" y="600" as="geometry" />
+          <mxGeometry height="30" width="110" x="2683.3" y="2184.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-76" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="动态库，线程栈、id" vertex="1">
-          <mxGeometry height="30" width="60" x="902" y="716" as="geometry" />
+          <mxGeometry height="30" width="60" x="2704.3" y="2262.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-77" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="未初始化的全局变量、静态变量等" vertex="1">
-          <mxGeometry height="30" width="60" x="898" y="918" as="geometry" />
+          <mxGeometry height="30" width="60" x="2700.3" y="2464.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="已初始化的全局变量、静态变量" vertex="1">
-          <mxGeometry height="30" width="113" x="891" y="966" as="geometry" />
+          <mxGeometry height="30" width="113" x="2693.3" y="2512.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-79" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="代码、常量等" vertex="1">
-          <mxGeometry height="30" width="60" x="898" y="1017" as="geometry" />
+          <mxGeometry height="30" width="60" x="2700.3" y="2563.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-80" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="vm_area_struct，描述具体的虚拟内存区域（VMA），组织方式为双向链表（mmap 指针）或红黑树（mm——rb指针）" vertex="1">
-          <mxGeometry height="165" width="92" x="571" y="564.5" as="geometry" />
+          <mxGeometry height="165" width="92" x="2400.92" y="2055.38" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-81" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="699" y="655" as="sourcePoint" />
-            <mxPoint x="709.57" y="573.12" as="targetPoint" />
+            <mxPoint x="2618.3" y="2201.88" as="sourcePoint" />
+            <mxPoint x="2628.87" y="2120" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
-          <mxGeometry height="30" width="60" x="743" y="753" as="geometry" />
-        </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-83" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="这些字段只是写出来，不必深究，重要的是知道 mm_struct 描述的是整个进程的虚拟地址空间，vm_area_struct 描述的是一个具体的 virtual memory area" vertex="1">
-          <mxGeometry height="30" width="295" x="685" y="548.5" as="geometry" />
+          <mxGeometry height="30" width="295" x="2500.92" y="2078" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-85" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="以32位机器为例，拿到 32 位虚拟内存地址" vertex="1">
-          <mxGeometry height="30" width="143" x="1011" y="798" as="geometry" />
+          <mxGeometry height="30" width="143" x="2813.3" y="2344.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="174" width="113" x="1176" y="768" as="geometry" />
+          <mxGeometry height="174" width="113" x="2978.3" y="2314.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-87" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
-          <mxGeometry height="30" width="60" x="1411" y="683" as="geometry" />
+          <mxGeometry height="30" width="60" x="3213.3" y="2229.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-88" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="页目录" vertex="1">
-          <mxGeometry height="30" width="60" x="1202.5" y="835" as="geometry" />
+          <mxGeometry height="30" width="60" x="3004.8" y="2381.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="110" width="120" x="1378" y="643" as="geometry" />
+          <mxGeometry height="110" width="120" x="3180.3" y="2189.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-90" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="969.34" y="863.44" as="sourcePoint" />
-            <mxPoint x="1171.75" y="863.44" as="targetPoint" />
+            <mxPoint x="2771.64" y="2410.32" as="sourcePoint" />
+            <mxPoint x="2974.05" y="2410.32" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="......" vertex="1">
-          <mxGeometry height="110" width="120" x="1378" y="1056" as="geometry" />
+          <mxGeometry height="110" width="120" x="3180.3" y="2602.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 1px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22text%3Bhtml%3D1%3BwhiteSpace%3Dwrap%3BstrokeColor%3Dnone%3BfillColor%3Dnone%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Brounded%3D0%3B%22%20value%3D%22%E9%A1%B5%E8%A1%A8%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%2260%22%20x%3D%221411%22%20y%3D%22682%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
-          <mxGeometry height="110" width="120" x="1378" y="915" as="geometry" />
+          <mxGeometry height="110" width="120" x="3180.3" y="2461.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-93" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="110" width="120" x="1378" y="774" as="geometry" />
+          <mxGeometry height="110" width="120" x="3180.3" y="2320.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-94" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="页表" vertex="1">
-          <mxGeometry height="30" width="60" x="1408" y="690" as="geometry" />
+          <mxGeometry height="30" width="60" x="3210.3" y="2236.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-95" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1289" y="793" as="sourcePoint" />
-            <mxPoint x="1377.96" y="692.18" as="targetPoint" />
+            <mxPoint x="3091.3" y="2339.88" as="sourcePoint" />
+            <mxPoint x="3180.26" y="2239.06" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-96" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1289" y="835" as="sourcePoint" />
-            <mxPoint x="1376.49" y="816.8" as="targetPoint" />
+            <mxPoint x="3091.3" y="2381.88" as="sourcePoint" />
+            <mxPoint x="3178.79" y="2363.68" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-97" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UC_ZkKNs-UR2Lu3csGiQ-92" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1289" y="898" as="sourcePoint" />
-            <mxPoint x="1339" y="848" as="targetPoint" />
+            <mxPoint x="3091.3" y="2444.88" as="sourcePoint" />
+            <mxPoint x="3141.3" y="2394.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-98" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.038;entryY=0.141;entryDx=0;entryDy=0;entryPerimeter=0;" target="UC_ZkKNs-UR2Lu3csGiQ-91" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1266" y="942" as="sourcePoint" />
-            <mxPoint x="1316" y="892" as="targetPoint" />
+            <mxPoint x="3068.3" y="2488.88" as="sourcePoint" />
+            <mxPoint x="3118.3" y="2438.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="389" width="120" x="1609" y="708" as="geometry" />
+          <mxGeometry height="389" width="120" x="3411.3" y="2254.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="708" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2254.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="746" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2292.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="820" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2366.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="782" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2328.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="896" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2442.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-105" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="858" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2404.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="934" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2480.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-107" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="972" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2518.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="4kb" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="1010" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2556.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-109" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="......" vertex="1">
-          <mxGeometry height="38" width="120" x="1609" y="1051" as="geometry" />
+          <mxGeometry height="38" width="120" x="3411.3" y="2597.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-110" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1498" y="703" as="sourcePoint" />
-            <mxPoint x="1608.21" y="725.97" as="targetPoint" />
+            <mxPoint x="3300.3" y="2249.88" as="sourcePoint" />
+            <mxPoint x="3410.51" y="2272.85" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-111" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UC_ZkKNs-UR2Lu3csGiQ-104" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1503" y="856" as="sourcePoint" />
-            <mxPoint x="1553" y="806" as="targetPoint" />
+            <mxPoint x="3305.3" y="2402.88" as="sourcePoint" />
+            <mxPoint x="3355.3" y="2352.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-112" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1498" y="972" as="sourcePoint" />
-            <mxPoint x="1608.92" y="799.26" as="targetPoint" />
+            <mxPoint x="3300.3" y="2518.88" as="sourcePoint" />
+            <mxPoint x="3411.2200000000003" y="2346.14" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="取虚拟地址的高10位，共可表示&amp;nbsp;&lt;div&gt;0 ~1023，用来查下一级页表的物理地址&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="185" x="1107" y="720" as="geometry" />
+          <mxGeometry height="30" width="185" x="2909.3" y="2266.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-115" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="取次高10位，用来查页框的物理地址，共可表示 0~1023" vertex="1">
-          <mxGeometry height="30" width="185" x="1348.5" y="590" as="geometry" />
+          <mxGeometry height="30" width="185" x="3267.8" y="2136.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-116" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="取低12位，共 0 ~ 4095 这刚好对应每个页框的大小 4 kb，将此作为偏移量既可以取到一个具体的字节" vertex="1">
-          <mxGeometry height="30" width="143" x="1600" y="663" as="geometry" />
+          <mxGeometry height="30" width="143" x="3402.3" y="2209.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-117" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;u&gt;从下面的运算不难看出，1k * 1k * 4k = 4 gb，恰好可以给 4gb 物理内存的每一个字节都完成映射&lt;/u&gt;" vertex="1">
-          <mxGeometry height="73" width="231" x="1117.5" y="610.5" as="geometry" />
+          <mxGeometry height="73" width="231" x="2993.79" y="2147.38" as="geometry" />
         </mxCell>
-        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-122" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-22" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-122" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-18" style="endArrow=classic;html=1;rounded=0;exitX=1.023;exitY=0.856;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="585.66" y="1106.78" />
+              <mxPoint x="2410.58" y="2688.92" />
             </Array>
-            <mxPoint x="571.26" y="765.98" as="sourcePoint" />
-            <mxPoint x="985.39" y="1109.92" as="targetPoint" />
+            <mxPoint x="2380.92" y="2326" as="sourcePoint" />
+            <mxPoint x="2810.31" y="2688.92" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-123" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="mm_struct 中存着 pgd，放着页表的虚拟内存地址，内核负责拿到物理地址，在 cpu 上运行时交给 cpu 的 cr3 寄存器" vertex="1">
-          <mxGeometry height="110" width="120" x="991" y="1029" as="geometry" />
+          <mxGeometry height="110" width="120" x="2793.3" y="2575.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-124" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="UC_ZkKNs-UR2Lu3csGiQ-86" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="987.54" y="756.52" />
+              <mxPoint x="2789.84" y="2303.4" />
             </Array>
-            <mxPoint x="1004" y="1029" as="sourcePoint" />
-            <mxPoint x="1054" y="979" as="targetPoint" />
+            <mxPoint x="2806.3" y="2575.88" as="sourcePoint" />
+            <mxPoint x="2856.3" y="2525.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-125" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="页表" vertex="1">
-          <mxGeometry height="30" width="60" x="1408" y="814" as="geometry" />
+          <mxGeometry height="30" width="60" x="3210.3" y="2360.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-126" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="页表" vertex="1">
-          <mxGeometry height="30" width="60" x="1408" y="955" as="geometry" />
+          <mxGeometry height="30" width="60" x="3210.3" y="2501.88" as="geometry" />
         </mxCell>
         <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-127" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Linux 使用 struct page 来描述一个页框，如果这个结构体的大小按 40 字节来算，把 1M 个页框描述起来就需要 40 MB，虽然不多但是和我们的分页目标就有些背道而驰了，所以再加一层页目录来完成“对页表的分页“" vertex="1">
-          <mxGeometry height="127" width="172" x="1623" y="1148" as="geometry" />
+          <mxGeometry height="127" width="172" x="3354.3" y="2678.88" as="geometry" />
+        </mxCell>
+        <mxCell id="UC_ZkKNs-UR2Lu3csGiQ-128" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;" value="这个过程就是虚拟地址 -&amp;gt; 物理地址的转换，这个过程并不是每次都要做。cpu 中有一块高速缓存——TLB块表，如果没有缓存的话，会进行下面的流程&lt;div&gt;这也是为什么，进程切换之后，一段时间内内存访问的效率很低，因为不同的进程都有自己的地址空间，缓存自然就失效了&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="236" x="3464.92" y="1986" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-2" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-18" style="endArrow=classic;html=1;rounded=0;exitX=1.007;exitY=0.868;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2788.92" y="2293" as="sourcePoint" />
+            <mxPoint x="2433.18" y="2256.05" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-3" edge="1" parent="1" source="Zn2lIvk_LDUlCDowoIxj-31" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" target="UC_ZkKNs-UR2Lu3csGiQ-80" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2437.42" y="2260.4" as="sourcePoint" />
+            <mxPoint x="2838.92" y="2243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-4" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-25" style="endArrow=classic;html=1;rounded=0;exitX=-0.016;exitY=0.093;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2142" y="2648.92" as="sourcePoint" />
+            <mxPoint x="1948.3600000000001" y="2716.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-5" connectable="0" parent="Zn2lIvk_LDUlCDowoIxj-4" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="env_start" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-6" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-25" style="endArrow=classic;html=1;rounded=0;exitX=-0.028;exitY=0.642;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Zn2lIvk_LDUlCDowoIxj-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2142" y="2648.92" as="sourcePoint" />
+            <mxPoint x="1954.08" y="2837.66" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-7" connectable="0" parent="Zn2lIvk_LDUlCDowoIxj-6" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="env_end" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;PATH= /usr/bin:/bin:/usr/local/bin&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;SHELL=/bin/bash&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;USER=diinkikot&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;......&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="113" width="162" x="1869" y="2716.92" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-9" edge="1" parent="1" source="Zn2lIvk_LDUlCDowoIxj-8" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2141" y="2790.92" as="sourcePoint" />
+            <mxPoint x="1928.94" y="2885.9300000000003" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="在 mm_struct 中，env_start 和 env_end 指向一块存放着环境变量字符串的连续内存区域，每个环境变量都类似如上，&#39;/0&#39; 结尾。在构建初始用户栈时，int argc char* argv[], char* envp[] 等会放在这里, main 中如果指定了也会传给 main 的栈帧" vertex="1">
+          <mxGeometry height="30" width="185" x="1835" y="2931.92" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-13" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-35" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.159;entryY=1.014;entryDx=0;entryDy=0;entryPerimeter=0;" target="Zn2lIvk_LDUlCDowoIxj-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2823.9" y="2163.61" />
+            </Array>
+            <mxPoint x="2966.92" y="2219" as="sourcePoint" />
+            <mxPoint x="2885.65" y="2068.09" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-14" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;ELF 文件&lt;/h1&gt;&lt;div&gt;Linux 中下列文件都是 ELF 文件，例如&lt;/div&gt;&lt;div&gt;1. 可重定向文件，xxx.o，这里外部的函数调用还没有被确定地址&lt;/div&gt;&lt;div&gt;2. 动态库，xxx.so，程序运行时会被加载到进程的地址空间中，多个进程可以共享同一份物理内存中的动态库的只读页面&lt;/div&gt;&lt;div&gt;3. 可执行文件&lt;/div&gt;&lt;div&gt;4. core dump 文件，进程收到 SIGSEGV SIGABRT SIGFPE 等时，如果配置了 ulimit -c 开启 core dump，会产生该文件记录发生异常时的内存状态以供调试（可使用 gdb）&lt;/div&gt;&lt;div&gt;5. ELF 文件可以分为链接视图、运行视图，前者的划分更细，分为多个 section，使用 Section Header Table 描述；后者用于初始化地址空间，一个 segment 可能包含多个 section&lt;/div&gt;" vertex="1">
+          <mxGeometry height="277" width="264" x="2781.92" y="1569" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-15" edge="1" parent="1" source="Zn2lIvk_LDUlCDowoIxj-14" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1.015;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3173.92" y="1796" as="sourcePoint" />
+            <mxPoint x="3144.67" y="1654.35" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="244" width="120" x="3147.92" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ELF Header" vertex="1">
+          <mxGeometry height="38" width="120" x="3147.92" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value=".text" vertex="1">
+          <mxGeometry height="43" width="120" x="3147.92" y="1658" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value=".data" vertex="1">
+          <mxGeometry height="38" width="120" x="3147.92" y="1701.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value=".bss" vertex="1">
+          <mxGeometry height="38" width="120" x="3147.92" y="1739.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="......" vertex="1">
+          <mxGeometry height="43" width="120" x="3147.92" y="1777.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Section Header Table" vertex="1">
+          <mxGeometry height="43" width="120" x="3147.92" y="1820.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-24" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3280.49" y="1613" as="sourcePoint" />
+            <mxPoint x="3330.49" y="1563" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-26" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;链接视图&lt;/h1&gt;&lt;p&gt;elf header，描述了文件类型、架构、入口地址、表格偏移等 elf 文件本身的信息；.text 存放代码、常量，.data 存放已初始化的全局变量、静态变量，.bss 存放未初始化的全局变量和局部静态变量（此时还没有真正开辟空间，是个预留位置）；Section Header Table 负责描述上面各个 section 的偏移量信息等&lt;/p&gt;" vertex="1">
+          <mxGeometry height="251.5" width="143" x="3278.8" y="1666" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="运行视图中，会将前面链接视图的 section 合并为若干 segment，即 ELF 文件的运行视图的 segment 可能包含多个 section，负责对程序的地址空间进行初始化。此时地址就已经确定了，初始化就是一个根据 ELF 文件的描述填充的过程。&lt;div&gt;这里若干 segment 的信息，使用 Program Header Table 维护&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="120" x="3341.92" y="1401" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ELF Header" vertex="1">
+          <mxGeometry height="43" width="120" x="3341.92" y="1378" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-29" edge="1" parent="1" source="UC_ZkKNs-UR2Lu3csGiQ-76" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=1.144;exitY=0.119;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2885.98" y="2266.45" />
+              <mxPoint x="2889.31" y="2032.5700000000002" />
+            </Array>
+            <mxPoint x="3070.92" y="2205" as="sourcePoint" />
+            <mxPoint x="2984.94" y="2032.5700000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-30" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;动态库&lt;/h1&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;在上面的链接视图之后，依然没有拿到动态库调用的地址。因为动态库在进程地址空间初始化时才被映射到共享区中，此时会在 .data 区域开辟一块更新动态库调用地址的区域，叫做 GOT 全局偏移量表，会在这里更新动态库调用的地址。&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;不过不一定会更新所有的，有一些调用会在使用时再解析并更新 GOT 表&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="184" width="298" x="2989.92" y="1931" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-32" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" target="Zn2lIvk_LDUlCDowoIxj-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2437.42" y="2260.4" as="sourcePoint" />
+            <mxPoint x="2440.92" y="2220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-31" parent="1" style="triangle;whiteSpace=wrap;html=1;shapeInside=1;direction=north;" value="" vertex="1">
+          <mxGeometry height="21.12" width="15" x="2429.92" y="2199.26" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct files_struct" vertex="1">
+          <mxGeometry height="34" width="120" x="2260.92" y="2220.38" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Zn2lIvk_LDUlCDowoIxj-37" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2260.92" y="2240" as="sourcePoint" />
+            <mxPoint x="2204.39" y="2258.86" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-36" connectable="0" parent="Zn2lIvk_LDUlCDowoIxj-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="fdt" vertex="1">
+          <mxGeometry relative="1" x="0.0353" y="1" as="geometry">
+            <mxPoint x="5" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct fdtable" vertex="1">
+          <mxGeometry height="38" width="92" x="1818" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-41" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="Zn2lIvk_LDUlCDowoIxj-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1818" y="2261.12" as="sourcePoint" />
+            <mxPoint x="1756.6100000000001" y="2302.87" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100.88" width="120" x="1665" y="2293.12" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct file" vertex="1">
+          <mxGeometry height="24.12" width="120" x="1665" y="2288" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct file" vertex="1">
+          <mxGeometry height="24.12" width="120" x="1665" y="2360.88" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct file" vertex="1">
+          <mxGeometry height="24.12" width="120" x="1665" y="2336.24" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct file" vertex="1">
+          <mxGeometry height="24.12" width="120" x="1665" y="2312.12" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="......" vertex="1">
+          <mxGeometry height="24.12" width="120" x="1665" y="2385" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-48" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1787" y="2303" as="sourcePoint" />
+            <mxPoint x="1830.75" y="2315.5600000000004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-49" connectable="0" parent="Zn2lIvk_LDUlCDowoIxj-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="f_op" vertex="1">
+          <mxGeometry relative="1" x="-0.0816" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="这个结构体中的主要内容就是函数指针，包括我们常说的 read、write。这个函数指针指向的调用，可能是普通文件的读写，往下也可能是键盘、屏幕各种设备自己的驱动程序。这个关系也是为什么我们常说 “Linux 下一切皆文件”" vertex="1">
+          <mxGeometry height="224.12" width="120" x="1831" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="struct file_operations" vertex="1">
+          <mxGeometry height="21.12" width="120" x="1831" y="2296" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-52" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font size=&quot;3&quot;&gt;其中，0 1 2 就是我们常说的 stdin stdout stderr，操作系统默认会打开这三个文件描述符，文件描述符也可以重定向，比如使用系统调用 dup2&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="142.88" width="248" x="1650" y="2067.12" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-53" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1665" y="2346" as="sourcePoint" />
+            <mxPoint x="1548.62" y="2342.12" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-54" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;进程间通信之匿名管道&lt;/h1&gt;&lt;p&gt;&lt;font size=&quot;3&quot;&gt;匿名管道，通过系统调用 pipe 创建，传入的 int fd[2] 类似一个输出型参数，可以用来查看分配的管道的两端&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="131.12" width="266" x="1277" y="2239.94" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;父进程&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1219.93" y="2357" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;子进程&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1472.93" y="2357" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="匿名管道" vertex="1">
+          <mxGeometry height="30" width="209" x="1297" y="2482" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-60" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="Zn2lIvk_LDUlCDowoIxj-61" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1235.04" y="2491.63" />
+            </Array>
+            <mxPoint x="1295.93" y="2491.63" as="sourcePoint" />
+            <mxPoint x="1352.03" y="2576.88" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="fd[0]" vertex="1">
+          <mxGeometry height="30" width="60" x="1219.93" y="2393" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="fd[0]" vertex="1">
+          <mxGeometry height="30" width="60" x="1472.93" y="2393" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="fd[1]" vertex="1">
+          <mxGeometry height="30" width="60" x="1538" y="2394" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="fd[1]" vertex="1">
+          <mxGeometry height="30" width="60" x="1283.93" y="2391" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-68" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;匿名管道只适用于有亲缘关系的进程之间，文件描述符需要手动释放，会在内核文件系统中创建虚拟 inode，数据的读写并不是通过实际的磁盘 io，而是在内核缓冲区中进行&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;分配的文件描述符是取得当前可分配的最小的两个，不一定是 3 4&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="276" x="1264" y="2566" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="读端" vertex="1">
+          <mxGeometry height="30" width="60" x="1231" y="2469" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="写端" vertex="1">
+          <mxGeometry height="30" width="60" x="1557" y="2462" as="geometry" />
+        </mxCell>
+        <mxCell id="Zn2lIvk_LDUlCDowoIxj-73" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1561.35" y="2503.57" />
+            </Array>
+            <mxPoint x="1563.5" y="2416.9999999999995" as="sourcePoint" />
+            <mxPoint x="1508.94" y="2503.57" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
