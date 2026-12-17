@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="第 1 页" id="bkpg-vmdH6seOqs-yyFy">
-    <mxGraphModel dx="3687" dy="2940" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+    <mxGraphModel dx="1299" dy="763" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1037,6 +1037,187 @@
         </mxCell>
         <mxCell id="AdShLIFPWn9DO6cvmDgb-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 50px;&quot;&gt;&lt;b&gt;&lt;u&gt;Linux 系统编程基础&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="526" x="196" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-1" edge="1" parent="1" source="AdShLIFPWn9DO6cvmDgb-2" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.374;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2957" y="1569" as="sourcePoint" />
+            <mxPoint x="2954.77" y="1718.37" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="关于中断" vertex="1">
+          <mxGeometry height="30" width="169" x="2367" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="外部设备1" vertex="1">
+          <mxGeometry height="30" width="95" x="2319" y="1791" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="外部设备2" vertex="1">
+          <mxGeometry height="30" width="95" x="2319" y="1844" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="外部设备3" vertex="1">
+          <mxGeometry height="30" width="95" x="2319" y="1897" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="时钟源" vertex="1">
+          <mxGeometry height="30" width="95" x="2319" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="中断控制器" vertex="1">
+          <mxGeometry height="271" width="95" x="2510.7" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1. 设备就绪" vertex="1">
+          <mxGeometry height="30" width="74.2" x="2329.4" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-11" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-3" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="DQQnM7SykXuysbfXWDHP-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2471.7" y="1886" as="sourcePoint" />
+            <mxPoint x="2521.7" y="1836" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2. 发起中断" vertex="1">
+          <mxGeometry height="30" width="71" x="2436.7" y="1806" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-13" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-8" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.998;exitY=0.115;exitDx=0;exitDy=0;" target="DQQnM7SykXuysbfXWDHP-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2578" y="1958" as="sourcePoint" />
+            <mxPoint x="2680.38" y="1790.51" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="98" width="202" x="2746" y="1733" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CPU" vertex="1">
+          <mxGeometry height="30" width="60" x="2817" y="1741" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="13" width="165" x="2764.5" y="1768.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="13" width="165" x="2764.5" y="1781.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="66.5" x="2813.75" y="1768.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-20" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-19" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="DQQnM7SykXuysbfXWDHP-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2795" y="1958" as="sourcePoint" />
+            <mxPoint x="2845" y="1908" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3. 通知 CPU" vertex="1">
+          <mxGeometry height="30" width="60" x="2632" y="1779" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2746" y="1813" as="sourcePoint" />
+            <mxPoint x="2607.57" y="1836.35" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4. 获取中断号" vertex="1">
+          <mxGeometry height="23" width="77" x="2649" y="1834" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-25" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-14" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2986" y="1958" as="sourcePoint" />
+            <mxPoint x="2981.74" y="1890.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="中断向量表&lt;div&gt;IDT&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="95" x="2975" y="1892" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5. cpu 保护现场" vertex="1">
+          <mxGeometry height="30" width="95" x="2828.3" y="1697" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-29" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-26" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DQQnM7SykXuysbfXWDHP-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="6. 根据中断号，查中断向量表，进行相应处理" vertex="1">
+          <mxGeometry height="26" width="133" x="2967" y="1836" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-31" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-26" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2721" y="1958" as="sourcePoint" />
+            <mxPoint x="2910.23" y="1945.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="各种硬件处理......" vertex="1">
+          <mxGeometry height="38" width="104" x="2807" y="1946" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.013;entryY=0.527;entryDx=0;entryDy=0;" target="DQQnM7SykXuysbfXWDHP-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2417" y="1958" as="sourcePoint" />
+            <mxPoint x="2467" y="1908" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-34" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-26" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.107;exitY=1.004;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="DQQnM7SykXuysbfXWDHP-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2851" y="1958" as="sourcePoint" />
+            <mxPoint x="2937.75" y="1996.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="时钟中断处理：&lt;div&gt;进程调度&lt;/div&gt;" vertex="1">
+          <mxGeometry height="35" width="104" x="2807" y="2002" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="69.5" width="153" x="2972" y="1725" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2778.3" y="1768.5" as="sourcePoint" />
+            <mxPoint x="2828.3" y="1718.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CPU 为支持系统调用，提供了 int 0x80 和 syscall XXX 这类指令" vertex="1">
+          <mxGeometry height="43" width="153" x="2972" y="1738.25" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="处理软中断" vertex="1">
+          <mxGeometry height="38" width="104" x="2807" y="2065" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-41" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-26" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.292;exitY=1.007;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="DQQnM7SykXuysbfXWDHP-40" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0189" y="-22.09" as="geometry">
+            <Array as="points" />
+            <mxPoint x="3000.45" y="1996" as="sourcePoint" />
+            <mxPoint x="3050.45" y="1946" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="系统调用函数表" vertex="1">
+          <mxGeometry height="35" width="104" x="2644.5" y="2124" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-43" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-40" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="DQQnM7SykXuysbfXWDHP-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2812" y="2054" as="sourcePoint" />
+            <mxPoint x="2862" y="2004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="系统调用&lt;div&gt;（陷阱）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="19" width="55.3" x="2764.5" y="2115" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-45" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.303;entryY=0.976;entryDx=0;entryDy=0;" target="DQQnM7SykXuysbfXWDHP-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2824.21" y="1916.64" as="sourcePoint" />
+            <mxPoint x="2751" y="2007" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="7. 执行完处理后，CPU 恢复现场，继续原来的任务" vertex="1">
+          <mxGeometry height="48" width="112.2" x="2819.8" y="1844" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-47" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;direction=west;tipX=-0.568;tipY=0.963;" value="由此我们不难得出下面两个结论&lt;div&gt;1. 系统调用号、中断号，本质上是数组下标&lt;/div&gt;&lt;div&gt;2. 操作系统，本质上是一个躺在中断处理上的代码块&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="290" x="2175" y="2093" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-48" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" target="DQQnM7SykXuysbfXWDHP-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2696.5" y="2064.17" as="sourcePoint" />
+            <mxPoint x="2603" y="1849" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="里面就包含了 read、write 等" vertex="1">
+          <mxGeometry height="30" width="107.7" x="2642.65" y="2031" as="geometry" />
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-50" edge="1" parent="1" source="DQQnM7SykXuysbfXWDHP-40" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2895" y="2076" as="sourcePoint" />
+            <mxPoint x="2839.93" y="2153.56" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQQnM7SykXuysbfXWDHP-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="缺页、野指针、除零（异常）" vertex="1">
+          <mxGeometry height="43" width="97" x="2804" y="2159" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
