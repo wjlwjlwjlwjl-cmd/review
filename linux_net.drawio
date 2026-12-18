@@ -1,0 +1,562 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="xMUEKVZGAFiEW9QEQcLd">
+    <mxGraphModel dx="1141" dy="825" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6hLWkvNN5EIJNt-resZF-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=default;strokeWidth=1;arcSize=18;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=none;" value="" vertex="1">
+          <mxGeometry height="409" width="142" x="1998" y="961" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TCP/IP 五层模型" vertex="1">
+          <mxGeometry height="44" width="124" x="2007" y="909" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="应用层" vertex="1">
+          <mxGeometry height="44" width="120" x="2011" y="972" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="传输层" vertex="1">
+          <mxGeometry height="44" width="117" x="2011" y="1058" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="网络层" vertex="1">
+          <mxGeometry height="44" width="120" x="2011" y="1144" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="数据链路层" vertex="1">
+          <mxGeometry height="44" width="120" x="2009.5" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="物理层" vertex="1">
+          <mxGeometry height="44" width="120" x="2009.5" y="1316" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2009.5" y="993" as="sourcePoint" />
+            <mxPoint x="1815.46" y="896.71" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;负责应用程序间的沟通，如 HTTP、SMTP、FTP 等&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="335" x="1471" y="879" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="HTTP 是应用层的协议，搭建一个 HTTP 服务器，本质是搭建一个支持 HTTP 请求解析和响应组装的 TCP 服务器&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;网址，其实就是 URL。URL 的组成：scheme://user:password@host:port/path?query#fragment，其中 scheme 是协议名称，此处为 http；user:password 字如其名，但其实不用了，连明文放在 GET、POST 都不安全，更不用说这里了；host 可能是域名，也可以是 ip（是前者的话 DNS 会进行解析）；port 为服务器端口；path 为请求路径；query 为请求字符串，例如 id=xxx&amp;amp;name=xxx&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;关于请求方法，比如注册登录时的密码信息，如果使用 GET 方法直接放在请求字符串中，那么在浏览器中直接就可以展示出来了；有人说用 POST 就安全了，而且注册登录往往伴随着服务端用户态的改变和 cookie、jwt 的形成等，语义上也比 GET 合适，但其实安全性上不成立，使用抓包就能直接查看 POST 方法请求体了&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="277" width="335" x="1471" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-22" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1965" y="1116.93" as="sourcePoint" />
+            <mxPoint x="1965" y="1214.0600000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-23" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2182" y="1206.96" as="sourcePoint" />
+            <mxPoint x="2182" y="1117.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="封装" vertex="1">
+          <mxGeometry height="30" width="60" x="1887" y="1144" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="分用" vertex="1">
+          <mxGeometry height="30" width="60" x="2205" y="1151" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-26" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontColor=light-dark(#000000,#EDEDED);" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;请求头&lt;/font&gt;&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-family: monospace;&quot;&gt;HTTP/Version StatusCode Explaination&lt;br&gt;key:val&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: monospace;&quot;&gt;key:val&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: monospace;&quot;&gt;key:val&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;monospace&quot;&gt;空行&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;monospace&quot;&gt;data&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="387" width="234" x="1223" y="942" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="状态行" vertex="1">
+          <mxGeometry height="30" width="60" x="1135" y="979" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="请求报头" vertex="1">
+          <mxGeometry height="30" width="60" x="1135" y="1023" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="正文" vertex="1">
+          <mxGeometry height="30" width="60" x="1135" y="1106" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=-0.018;entryY=0.53;entryDx=0;entryDy=0;entryPerimeter=0;" target="6hLWkvNN5EIJNt-resZF-35" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3803" y="-3.72" as="geometry">
+            <Array as="points">
+              <mxPoint x="2291.45" y="1060.61" />
+              <mxPoint x="2250.31" y="948.83" />
+            </Array>
+            <mxPoint x="2128" y="1063" as="sourcePoint" />
+            <mxPoint x="2296.97" y="948.83" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="传输层负责数据能够从发送端发送的接收端" vertex="1">
+          <mxGeometry height="25" width="251" x="2453" y="928" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2482.58" y="956.96" as="sourcePoint" />
+            <mxPoint x="2446.85" y="1002.84" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;h2&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;UDP&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font&gt;特点：&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;1. 无连接&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;2. 不可靠传输&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;3. 面向数据报&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;（UDP 数据报既不可拆分也不可合并&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;一次 sendto 要和 recvfrom 一一对应）&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;搭建 UDP 服务器流程&lt;/div&gt;&lt;div&gt;1. 创建套接字 socket，使用系统调用 socket，可以拿到套接字的 file descriptor&lt;/div&gt;&lt;div&gt;2. 绑定端口，调用系统调用 bind。服务器需要固定下来，客户端发起连接时也需要，但是后者并不被在意，所以可以不手动调用，操作系统会自动分配一个进行绑定&lt;/div&gt;&lt;div&gt;3. 服务端调用 recvfrom 从套接字读取数据报文到缓冲区&lt;/div&gt;&lt;div&gt;4. sendto，客户端调用，将缓冲区的数据发送到服务器（服务器的 IP、端口等，放在 struct sock_addr 中，注意可读字符串和网络二进制数据的转换，inet_pton 等接口）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="281" width="251" x="2342" y="1014" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-41" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;base=13;size=54;position=0.59;position2=0.32;" value="" vertex="1">
+          <mxGeometry height="149.5" width="142" x="2545" y="1022" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="一个进程可以绑定多个端口吗？&lt;div&gt;答案是完全可以的，比如 RabbitMQ 的 5672 和 Web 管理界面的 15672&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="124" x="2556" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-43" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;direction=west;position2=0.02;size=127;position=0.4;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;一个端口可以绑定多个进程吗？&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;一般是不可以的，端口号存在的目的就是为了和 IP 加在一起能够在网络上定位到一个主机的一个具体进程。&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;但是也有特殊情况，比如通过 setsockopt 设置了 SO_REUSEPORT，就可以一个端口绑定多个进程，Linux 系统会负载均衡的把请求放到这些进程上&lt;/div&gt;" vertex="1">
+          <mxGeometry height="360" width="124" x="2207" y="1181" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="294" x="2385" y="1382" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;UDP 报文结构&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="131" x="2385" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="294" x="2385" y="1412" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-47" edge="1" parent="1" source="6hLWkvNN5EIJNt-resZF-46" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="6hLWkvNN5EIJNt-resZF-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2391" y="1448" as="sourcePoint" />
+            <mxPoint x="2441" y="1398" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位源端口" vertex="1">
+          <mxGeometry height="30" width="77.5" x="2420.75" y="1382" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位目的端口" vertex="1">
+          <mxGeometry height="30" width="91" x="2562.5" y="1382" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位 URP 长度" vertex="1">
+          <mxGeometry height="25" width="95.25" x="2411.88" y="1414.5" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位 校验和" vertex="1">
+          <mxGeometry height="30" width="91" x="2564.5" y="1412" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="共 8 字节" vertex="1">
+          <mxGeometry height="30" width="60" x="2679" y="1401" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="正文（如果有）&lt;div&gt;从 16 位 UDP 长度可以看出，UDP 报文+正文长度最大为 64 KB&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="294" x="2385" y="1442" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-55" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2704" y="943" as="sourcePoint" />
+            <mxPoint x="2893.34" y="987.56" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;h2&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;TCP&lt;/span&gt;&lt;/h2&gt;&lt;div&gt;&lt;font&gt;特点：&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;1. 有连接（三次挥手、四次握手）&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;2. 可靠传输（确认应答、超时重传等）&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;3. 面向字节流（滑动窗口等）&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;搭建 TCP 服务器的流程，bind 绑定端口及之前的相似，但是多了下面的步骤&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;1. 在某个端口接收连接，使用系统调用 listen&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;2. 监听之后，可以通过系统调用 accept 获取一个连接；成功获取的话，会返回一个文件描述符，可通过 read、write 这个文件描述符来收发消息&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;3. 对于客户端，也是先创建套接字，端口可以系统随机分配；之后调用 connect 建立连接（服务端监听端口和 ip 信息同样放在 sock_addr 中）。之后通过返回的文件描述符读写来收发信息&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="267" width="251" x="2841" y="1014" as="geometry" />
+        </mxCell>
+        <mxCell id="6hLWkvNN5EIJNt-resZF-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="UDP 会创建 接收缓冲区，并且接收缓冲区放不下的报文会被直接丢弃；没有和 TCP 相同概念的发送缓冲区" vertex="1">
+          <mxGeometry height="65" width="256" x="2417" y="1539" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;TCP 的报文结构&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="108" x="2933" y="1333" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="256" x="2933" y="1373" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="256" x="2933" y="1403" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="256" x="2933" y="1432.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="256" x="2933" y="1462.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="256" x="2933" y="1492" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="选项" vertex="1">
+          <mxGeometry height="55" width="256" x="2933" y="1522" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据正文" vertex="1">
+          <mxGeometry height="55" width="256" x="2933" y="1577" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-10" edge="1" parent="1" source="VTz1Apg_lFxdj29QjTQ1-4" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VTz1Apg_lFxdj29QjTQ1-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3013" y="1423" as="sourcePoint" />
+            <mxPoint x="3063" y="1373" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位源端口号" vertex="1">
+          <mxGeometry height="30" width="84" x="2953" y="1373" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位目的端口号" vertex="1">
+          <mxGeometry height="30" width="95.25" x="3076" y="1373" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 位序号" vertex="1">
+          <mxGeometry height="30" width="145" x="2988.5" y="1402.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 位确认序号" vertex="1">
+          <mxGeometry height="30" width="142" x="2990" y="1433" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-16" edge="1" parent="1" source="VTz1Apg_lFxdj29QjTQ1-6" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VTz1Apg_lFxdj29QjTQ1-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2861" y="1475" as="sourcePoint" />
+            <mxPoint x="2911" y="1425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50" x="2965" y="1462" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-23" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2901.34" y="1421.37" as="sourcePoint" />
+            <mxPoint x="2950" y="1475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4位首部长度&lt;div&gt;（单位是 4 字节，即 TCP 报头最大长度为 60 字节，事实上，“选项”部分为空的话，最短为 20 字节）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="102" x="2816" y="1327" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-26" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2901.98" y="1476.7" as="sourcePoint" />
+            <mxPoint x="2990" y="1475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="6位保留位（和 UDP 固定的报文结构相比，报头有可兼容的修改空间" vertex="1">
+          <mxGeometry height="30" width="91" x="2810" y="1474" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="95.25" x="2778" y="1561" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-29" edge="1" parent="1" source="VTz1Apg_lFxdj29QjTQ1-31" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2956.66" y="1505.66" as="sourcePoint" />
+            <mxPoint x="3037" y="1479" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" x="2795.63" y="1561" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="2810.63" y="1561" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-32" edge="1" parent="1" source="VTz1Apg_lFxdj29QjTQ1-31" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VTz1Apg_lFxdj29QjTQ1-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2775" y="1611" as="sourcePoint" />
+            <mxPoint x="2825" y="1561" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="URG ACK PSH RST SYN FIN" vertex="1">
+          <mxGeometry height="30" width="166" x="2739" y="1591" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位窗口大小" vertex="1">
+          <mxGeometry height="30" width="120" x="3064" y="1463" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位校验和" vertex="1">
+          <mxGeometry height="30" width="84" x="2951" y="1492.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-37" edge="1" parent="1" source="VTz1Apg_lFxdj29QjTQ1-8" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="VTz1Apg_lFxdj29QjTQ1-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3012" y="1546" as="sourcePoint" />
+            <mxPoint x="3062" y="1496" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="16 位紧急指针" vertex="1">
+          <mxGeometry height="30" width="117" x="3065.13" y="1492" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="1. 设置了 ACK 时，32 位确认序号有效&lt;div&gt;2. PSH 催促对方赶紧处理自己缓冲区中的数据&lt;/div&gt;&lt;div&gt;3. RST 接收到此报文的一方会立即断开连接&lt;/div&gt;&lt;div&gt;4. SYN、FIN 建立、断开连接&lt;/div&gt;&lt;div&gt;5. URG，16 位紧急指针是否有效&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="214" x="2714" y="1629" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-41" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3171.25" y="1478" as="sourcePoint" />
+            <mxPoint x="3257.15" y="1478" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="在第二三次握手时，双方会根据自己的接收能力交换窗口大小，后面会在报文发送过程中根据缓冲区余量动态调整" vertex="1">
+          <mxGeometry height="34.5" width="145" x="3256" y="1463" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="可靠性" vertex="1">
+          <mxGeometry height="30" width="60" x="2963" y="1878" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="确认应答" vertex="1">
+          <mxGeometry height="30" width="131" x="3410" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-49" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="193" width="150" x="3527" y="1657" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-50" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="VTz1Apg_lFxdj29QjTQ1-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3527" y="1668" as="sourcePoint" />
+            <mxPoint x="3577" y="1618" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-52" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" target="VTz1Apg_lFxdj29QjTQ1-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3527" y="1754" as="sourcePoint" />
+            <mxPoint x="3577" y="1704" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-53" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.006;entryY=0.856;entryDx=0;entryDy=0;entryPerimeter=0;" target="VTz1Apg_lFxdj29QjTQ1-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3677" y="1803" as="sourcePoint" />
+            <mxPoint x="3727" y="1753" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-54" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3675" y="1706.0000000000005" as="sourcePoint" />
+            <mxPoint x="3525" y="1733.7500000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1～1000" vertex="1">
+          <mxGeometry height="30" width="77.5" x="3559" y="1657" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK 1001" vertex="1">
+          <mxGeometry height="30" width="60" x="3559" y="1694" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1001～2000" vertex="1">
+          <mxGeometry height="30" width="88" x="3555" y="1745" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK 2001" vertex="1">
+          <mxGeometry height="30" width="60" x="3545" y="1791" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="发送方" vertex="1">
+          <mxGeometry height="30" width="60" x="3498" y="1619" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="接收方" vertex="1">
+          <mxGeometry height="30" width="60" x="3647" y="1619" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="tcp 会给每个字节编号（见 32 位序号）&lt;div&gt;接收方会发送 ACK 标志位的响应报文（见 32 位确认序号），表示已经接收到了哪些字节，以及接下来从哪里开始发送&lt;/div&gt;" vertex="1">
+          <mxGeometry height="37" width="181" x="3736" y="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-64" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1955" as="geometry">
+            <Array as="points">
+              <mxPoint x="3245" y="1850" />
+            </Array>
+            <mxPoint x="3030.16" y="1894.03" as="sourcePoint" />
+            <mxPoint x="3406.92" y="1925.34" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="超时重传" vertex="1">
+          <mxGeometry height="30" width="72" x="3417" y="1911" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="报文丢失分为两种情况，一种是报文本身丢失，另一种是 ACK 丢失&lt;div&gt;重发消息的话，对于后者会受到重复消息，TCP 本身就会对每个字节编号，所以去重很容易&lt;/div&gt;&lt;div&gt;但是多久重新发送一次呢？&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;下面的是曾经的实现，不是现在更复杂的做法，但是原理是相同的&lt;/div&gt;&lt;div&gt;以 500 ms 为单位，每次判定超时重传的时间都是 500 ms 的整数倍，例如 500 ms、500 * 2 ms、500 * 4 ms ......&lt;/div&gt;&lt;div&gt;累计到一定重传次数，会断开连接&lt;/div&gt;" vertex="1">
+          <mxGeometry height="169" width="272" x="3417" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-67" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.76" as="geometry">
+            <Array as="points">
+              <mxPoint x="3032" y="1828" />
+            </Array>
+            <mxPoint x="3032" y="1878" as="sourcePoint" />
+            <mxPoint x="3403.93" y="1677.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-68" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.5844" as="geometry">
+            <Array as="points">
+              <mxPoint x="3034.71" y="2024.01" />
+              <mxPoint x="3154.94" y="2133.11" />
+            </Array>
+            <mxPoint x="3017.33" y="1912.34" as="sourcePoint" />
+            <mxPoint x="3333.33" y="2217.23" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="快重传" vertex="1">
+          <mxGeometry height="30" width="116" x="3354" y="2196" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;在滑动窗口中，确认应答机制依然有效，但是接收方发送的 ACK 标识的是下一个期望收到的字节的序号，例如 1 ~ 1000、2001 ~ 3000、3001 ~ 4000 ...... 都收到了，但是 1001 ~ 2000 丢失，这时只会发送 1001。当发送方连续接收到三次 1001，就会直接重新发送（即使没到达超时时间）&lt;/span&gt;" vertex="1">
+          <mxGeometry height="37" width="293.5" x="3353.5" y="2265" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-71" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0513" as="geometry">
+            <Array as="points">
+              <mxPoint x="2989.35" y="2082.04" />
+            </Array>
+            <mxPoint x="2989.35" y="1919.83" as="sourcePoint" />
+            <mxPoint x="3319.8695039682534" y="2369.44" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;连接管理：三次握手四次挥手（以客户端主动断开连接为例）&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="344" x="3338" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-76" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="577" width="120" x="3393" y="2446" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-77" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="客户端" vertex="1">
+          <mxGeometry height="30" width="60" x="3362" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-79" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="服务器" vertex="1">
+          <mxGeometry height="30" width="60" x="3485" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-80" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3393.0000000000005" y="2507" as="sourcePoint" />
+            <mxPoint x="3515.99" y="2534.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CLOSED" vertex="1">
+          <mxGeometry height="30" width="60" x="3320" y="2421" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-83" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CLOSED" vertex="1">
+          <mxGeometry height="30" width="60" x="3540" y="2426" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-84" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="LISTEN" vertex="1">
+          <mxGeometry height="30" width="60" x="3540" y="2476" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-85" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="SYN_SEND" vertex="1">
+          <mxGeometry height="30" width="72" x="3300" y="2492" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-86" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="SYN_RCVD" vertex="1">
+          <mxGeometry height="30" width="60" x="3545" y="2522" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-87" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="SYN" vertex="1">
+          <mxGeometry height="30" width="60" x="3423" y="2499" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-88" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3513" y="2535" as="sourcePoint" />
+            <mxPoint x="3394.07" y="2565.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-89" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK + SYN" vertex="1">
+          <mxGeometry height="30" width="77.25" x="3405.75" y="2524" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-90" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3393" y="2567" as="sourcePoint" />
+            <mxPoint x="3515.9899999999993" y="2594.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-91" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK" vertex="1">
+          <mxGeometry height="30" width="60" x="3422" y="2558" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ESTABLISHED" vertex="1">
+          <mxGeometry height="30" width="108" x="3280" y="2552" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-93" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ESTABLISHED" vertex="1">
+          <mxGeometry height="30" width="108" x="3523" y="2579" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-96" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;startArrow=classic;endSize=8;startSize=8;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;" value="">
+          <mxGeometry relative="1" width="140" as="geometry">
+            <Array as="points" />
+            <mxPoint x="3671" y="2506" as="sourcePoint" />
+            <mxPoint x="3671" y="2601.53" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-97" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="三次握手&lt;div&gt;其实严格来说是四次，不过二三次合到一起了。目的是确定双方都有建立连接的能力，并探测网络环境&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="178" x="3694" y="2535" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-98" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3393" y="2641" as="sourcePoint" />
+            <mxPoint x="3515.9899999999993" y="2668.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-99" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3511.46" y="2612" as="sourcePoint" />
+            <mxPoint x="3392.53" y="2642.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-100" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3511.46" y="2708" as="sourcePoint" />
+            <mxPoint x="3392.53" y="2738.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-101" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3391.5" y="2678" as="sourcePoint" />
+            <mxPoint x="3514.4899999999993" y="2705.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-102" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK" vertex="1">
+          <mxGeometry height="30" width="60" x="3434" y="2633" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-103" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DATA" vertex="1">
+          <mxGeometry height="30" width="60" x="3419" y="2600" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DATA" vertex="1">
+          <mxGeometry height="30" width="60" x="3419" y="2667" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-105" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK" vertex="1">
+          <mxGeometry height="30" width="60" x="3414.38" y="2701" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-106" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3545" y="2750.06" as="sourcePoint" />
+            <mxPoint x="3545" y="2613.94" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="中间的数据交互&lt;div&gt;read、write&lt;/div&gt;" vertex="1">
+          <mxGeometry height="37" width="132" x="3594" y="2663" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-108" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3511.46" y="2806" as="sourcePoint" />
+            <mxPoint x="3392.53" y="2836.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-109" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3393" y="2776" as="sourcePoint" />
+            <mxPoint x="3515.9899999999993" y="2803.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-110" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3393" y="2881" as="sourcePoint" />
+            <mxPoint x="3515.9899999999993" y="2908.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-111" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3513" y="2850" as="sourcePoint" />
+            <mxPoint x="3394.07" y="2880.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FIN_WAIT1" vertex="1">
+          <mxGeometry height="30" width="84" x="3296" y="2763" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-113" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FIN_WAIT2" vertex="1">
+          <mxGeometry height="30" width="66" x="3305" y="2818" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CLOSE_WAIT" vertex="1">
+          <mxGeometry height="30" width="90" x="3529" y="2788" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-115" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="LAST_ACK" vertex="1">
+          <mxGeometry height="30" width="77.25" x="3535" y="2836" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-116" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TIME_WAIT" vertex="1">
+          <mxGeometry height="30" width="60" x="3308" y="2868" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-117" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CLOSED" vertex="1">
+          <mxGeometry height="33" width="66" x="3529" y="2895" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-118" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CLOSED" vertex="1">
+          <mxGeometry height="30" width="60" x="3305" y="2990" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-119" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FIN" vertex="1">
+          <mxGeometry height="30" width="60" x="3422" y="2763" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-120" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK" vertex="1">
+          <mxGeometry height="30" width="60" x="3410" y="2799" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-121" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FIN" vertex="1">
+          <mxGeometry height="30" width="60" x="3422" y="2838" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-122" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ACK" vertex="1">
+          <mxGeometry height="30" width="60" x="3428" y="2872" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-123" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3660" y="2928" as="sourcePoint" />
+            <mxPoint x="3660" y="2782.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-124" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="四次挥手&lt;div&gt;确保双方的数据都已经完成传输，并断开连接&lt;/div&gt;&lt;div&gt;当服务端出现大量 CLOSE_WAIT 状态，往往是服务端代码没有主动 close(sockfd)，导致服务端压根没有发送自己这个方向的 FIN，停留在 CLOSE_WAIT 状态&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="224" x="3694" y="2802" as="geometry" />
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-125" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3296" y="3008.79" as="sourcePoint" />
+            <mxPoint x="3296" y="2882" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VTz1Apg_lFxdj29QjTQ1-127" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;服务端发送 ACK 之后，客户端进入 TIME_WAIT，会等待两个 MSL（&lt;/span&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;span style=&quot;color: rgb(15, 17, 21); background-color: rgb(255, 255, 255);&quot;&gt;&lt;span class=&quot;&quot; style=&quot;&quot;&gt;Maximum Segment Lifetime&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;&quot; style=&quot;color: rgb(15, 17, 21); background-color: rgb(255, 255, 255);&quot;&gt;最大报文段生存时间）来保证以下两点&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;span class=&quot;&quot; style=&quot;color: rgb(15, 17, 21); background-color: rgb(255, 255, 255);&quot;&gt;1. 防止出现客户端 ACK 丢失，服务器重新发送 FIN 时客户端已退出的情况（为什么是两个 MSL？客户端 ACK 发送需要一个，服务端 FIN 需要一个，所以至少两个&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;span class=&quot;&quot; style=&quot;color: rgb(15, 17, 21); background-color: rgb(255, 255, 255);&quot;&gt;2. 网络中残留的双方报文，要么到达，要么丢失（后续再在这个端口的服务器收到这种“上个世纪”的残留报文可能会出现业务混乱的问题）&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="203" width="214" x="3071" y="2876" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
