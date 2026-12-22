@@ -16,7 +16,7 @@ func mustCopy(dst io.Writer, src io.Reader) {
 	}
 }
 
-func main3() {
+func main() {
 	conn, err := net.Dial("tcp", "localhost:8000")
 	if err != nil {
 		log.Fatal(err)

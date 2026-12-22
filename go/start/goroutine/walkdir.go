@@ -19,7 +19,7 @@ func cancelled(done chan struct{}) bool {
 	}
 }
 
-func main() {
+func main7() {
 	input := bufio.NewScanner(os.Stdin)
 	nbytes := make(chan int64)
 	wg := sync.WaitGroup{}
