@@ -7,7 +7,7 @@ import (
 	"net"
 )
 
-func main() {
+func main8() {
 	listener, err := net.Listen("tcp", "localhost:8000")
 	if err != nil {
 		log.Fatal(err)
